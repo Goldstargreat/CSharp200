@@ -14,7 +14,7 @@ C# 기초 예제를 하나씩 따라 만들며 공부하는 저장소입니다.
 
 | 번호 | 프로젝트 | 폴더 | 내용 |
 |------|----------|------|------|
-| A002 | A002_HelloWorld | `CSharp200/` | 버튼을 누르면 메시지 박스로 "Hello, World" 출력 |
+| A002 | A002_HelloWorld | `A002_HelloWorld/` | 버튼을 누르면 메시지 박스로 "Hello, World" 출력 |
 | A003 | A003_WinForms | `A003_WinForms/` | 이름을 입력받아 "안녕하세요, ○○님!" 인사 출력 |
 | A004 | A004_Variable | `A004_Variable/` | 이름(`string`), 나이(`int`), 키(`double`)를 입력받아 출력 |
 
