@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="A003_Console/A003_Console.csproj" />
   <Project Path="CSharp200/A002_HelloWorld.csproj" />
 </Solution>
