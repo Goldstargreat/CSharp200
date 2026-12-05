@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace A003_Console
+namespace A003_WinForms
 {
 	internal static class Program
 	{

@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{DDF6F5C4-8332-48C4-B63A-1DE8BA4F2FEC}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>A003_Console</RootNamespace>
-    <AssemblyName>A003_Console</AssemblyName>
+    <RootNamespace>A003_WinForms</RootNamespace>
+    <AssemblyName>A003_WinForms</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>

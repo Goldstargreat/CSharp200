@@ -1,4 +1,4 @@
-﻿namespace A003_Console
+﻿namespace A003_WinForms
 {
 	partial class Form1
 	{

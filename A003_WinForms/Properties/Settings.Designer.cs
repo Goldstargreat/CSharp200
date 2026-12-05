@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace A003_Console.Properties
+namespace A003_WinForms.Properties
 {
 
 
