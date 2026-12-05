@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="A003_WinForms/A003_WinForms.csproj" />
-  <Project Path="CSharp200/A002_HelloWorld.csproj" />
+  <Project Path="A003_WinForms/A003_WinForms.csproj" Id="ddf6f5c4-8332-48c4-b63a-1de8ba4f2fec" />
+  <Project Path="CSharp200/A002_HelloWorld.csproj" Id="dca47035-2a08-40eb-a7f4-d3a57776f35b" />
 </Solution>
