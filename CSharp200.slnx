@@ -3,4 +3,5 @@
   <Folder Name="/솔루션 항목/" />
   <Project Path="A002_HelloWorld/A002_HelloWorld.csproj" Id="dca47035-2a08-40eb-a7f4-d3a57776f35b" />
   <Project Path="A004_Variable/A004_Variable.csproj" Id="badb0762-9d7e-44a9-a997-16b381ed5c4e" />
+  <Project Path="A005_String/A005_String.csproj" Id="c49cafa4-7595-4008-adc6-3eaae31ca0d8" />
 </Solution>
