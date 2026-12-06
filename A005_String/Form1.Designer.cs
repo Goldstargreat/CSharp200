@@ -34,9 +34,10 @@
 			// 
 			// button1
 			// 
-			this.button1.Location = new System.Drawing.Point(30, 30);
+			this.button1.Location = new System.Drawing.Point(34, 38);
+			this.button1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(120, 35);
+			this.button1.Size = new System.Drawing.Size(137, 44);
 			this.button1.TabIndex = 0;
 			this.button1.Text = "실행";
 			this.button1.UseVisualStyleBackColor = true;
@@ -46,22 +47,26 @@
 			// 
 			this.label1.AutoSize = true;
 			this.label1.Font = new System.Drawing.Font("굴림", 12F);
-			this.label1.Location = new System.Drawing.Point(30, 90);
+			this.label1.Location = new System.Drawing.Point(34, 112);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(0, 16);
+			this.label1.Size = new System.Drawing.Size(0, 20);
 			this.label1.TabIndex = 1;
+			this.label1.Text = "결과가 여기에 표시됩니다.";
 			// 
 			// Form1
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 12F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(400, 250);
+			this.ClientSize = new System.Drawing.Size(457, 312);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.button1);
+			this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.Name = "Form1";
 			this.Text = "A005_String";
+			this.Load += new System.EventHandler(this.Form1_Load);
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 
 		#endregion
