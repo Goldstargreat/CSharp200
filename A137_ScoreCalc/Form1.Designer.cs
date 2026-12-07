@@ -29,17 +29,17 @@
 		private void InitializeComponent()
 		{
 			this.grpInput = new System.Windows.Forms.GroupBox();
-			this.grpResult = new System.Windows.Forms.GroupBox();
-			this.lblKor = new System.Windows.Forms.Label();
-			this.lblMath = new System.Windows.Forms.Label();
-			this.lblEng = new System.Windows.Forms.Label();
-			this.txtKor = new System.Windows.Forms.TextBox();
-			this.txtMath = new System.Windows.Forms.TextBox();
 			this.txtEng = new System.Windows.Forms.TextBox();
-			this.lblTotal = new System.Windows.Forms.Label();
-			this.lblAvg = new System.Windows.Forms.Label();
-			this.txtTotal = new System.Windows.Forms.TextBox();
+			this.txtMath = new System.Windows.Forms.TextBox();
+			this.txtKor = new System.Windows.Forms.TextBox();
+			this.lblEng = new System.Windows.Forms.Label();
+			this.lblMath = new System.Windows.Forms.Label();
+			this.lblKor = new System.Windows.Forms.Label();
+			this.grpResult = new System.Windows.Forms.GroupBox();
 			this.txtAvg = new System.Windows.Forms.TextBox();
+			this.txtSum = new System.Windows.Forms.TextBox();
+			this.lblAvg = new System.Windows.Forms.Label();
+			this.lblSum = new System.Windows.Forms.Label();
 			this.btnCalc = new System.Windows.Forms.Button();
 			this.grpInput.SuspendLayout();
 			this.grpResult.SuspendLayout();
@@ -60,36 +60,26 @@
 			this.grpInput.TabStop = false;
 			this.grpInput.Text = "성적입력";
 			// 
-			// grpResult
+			// txtEng
 			// 
-			this.grpResult.Controls.Add(this.txtAvg);
-			this.grpResult.Controls.Add(this.txtTotal);
-			this.grpResult.Controls.Add(this.lblAvg);
-			this.grpResult.Controls.Add(this.lblTotal);
-			this.grpResult.Location = new System.Drawing.Point(300, 20);
-			this.grpResult.Name = "grpResult";
-			this.grpResult.Size = new System.Drawing.Size(260, 212);
-			this.grpResult.TabIndex = 1;
-			this.grpResult.TabStop = false;
-			this.grpResult.Text = "결과";
+			this.txtEng.Location = new System.Drawing.Point(135, 125);
+			this.txtEng.Name = "txtEng";
+			this.txtEng.Size = new System.Drawing.Size(100, 25);
+			this.txtEng.TabIndex = 5;
 			// 
-			// lblKor
+			// txtMath
 			// 
-			this.lblKor.AutoSize = true;
-			this.lblKor.Location = new System.Drawing.Point(21, 39);
-			this.lblKor.Name = "lblKor";
-			this.lblKor.Size = new System.Drawing.Size(36, 18);
-			this.lblKor.TabIndex = 0;
-			this.lblKor.Text = "국어";
+			this.txtMath.Location = new System.Drawing.Point(135, 77);
+			this.txtMath.Name = "txtMath";
+			this.txtMath.Size = new System.Drawing.Size(100, 25);
+			this.txtMath.TabIndex = 4;
 			// 
-			// lblMath
+			// txtKor
 			// 
-			this.lblMath.AutoSize = true;
-			this.lblMath.Location = new System.Drawing.Point(21, 85);
-			this.lblMath.Name = "lblMath";
-			this.lblMath.Size = new System.Drawing.Size(36, 18);
-			this.lblMath.TabIndex = 1;
-			this.lblMath.Text = "수학";
+			this.txtKor.Location = new System.Drawing.Point(135, 31);
+			this.txtKor.Name = "txtKor";
+			this.txtKor.Size = new System.Drawing.Size(100, 25);
+			this.txtKor.TabIndex = 3;
 			// 
 			// lblEng
 			// 
@@ -100,35 +90,50 @@
 			this.lblEng.TabIndex = 2;
 			this.lblEng.Text = "영어";
 			// 
-			// txtKor
+			// lblMath
 			// 
-			this.txtKor.Location = new System.Drawing.Point(135, 31);
-			this.txtKor.Name = "txtKor";
-			this.txtKor.Size = new System.Drawing.Size(100, 25);
-			this.txtKor.TabIndex = 3;
+			this.lblMath.AutoSize = true;
+			this.lblMath.Location = new System.Drawing.Point(21, 85);
+			this.lblMath.Name = "lblMath";
+			this.lblMath.Size = new System.Drawing.Size(36, 18);
+			this.lblMath.TabIndex = 1;
+			this.lblMath.Text = "수학";
 			// 
-			// txtMath
+			// lblKor
 			// 
-			this.txtMath.Location = new System.Drawing.Point(135, 77);
-			this.txtMath.Name = "txtMath";
-			this.txtMath.Size = new System.Drawing.Size(100, 25);
-			this.txtMath.TabIndex = 4;
+			this.lblKor.AutoSize = true;
+			this.lblKor.Location = new System.Drawing.Point(21, 39);
+			this.lblKor.Name = "lblKor";
+			this.lblKor.Size = new System.Drawing.Size(36, 18);
+			this.lblKor.TabIndex = 0;
+			this.lblKor.Text = "국어";
 			// 
-			// txtEng
+			// grpResult
 			// 
-			this.txtEng.Location = new System.Drawing.Point(135, 125);
-			this.txtEng.Name = "txtEng";
-			this.txtEng.Size = new System.Drawing.Size(100, 25);
-			this.txtEng.TabIndex = 5;
+			this.grpResult.Controls.Add(this.txtAvg);
+			this.grpResult.Controls.Add(this.txtSum);
+			this.grpResult.Controls.Add(this.lblAvg);
+			this.grpResult.Controls.Add(this.lblSum);
+			this.grpResult.Location = new System.Drawing.Point(300, 20);
+			this.grpResult.Name = "grpResult";
+			this.grpResult.Size = new System.Drawing.Size(260, 212);
+			this.grpResult.TabIndex = 1;
+			this.grpResult.TabStop = false;
+			this.grpResult.Text = "결과";
 			// 
-			// lblTotal
+			// txtAvg
 			// 
-			this.lblTotal.AutoSize = true;
-			this.lblTotal.Location = new System.Drawing.Point(21, 39);
-			this.lblTotal.Name = "lblTotal";
-			this.lblTotal.Size = new System.Drawing.Size(36, 18);
-			this.lblTotal.TabIndex = 0;
-			this.lblTotal.Text = "총점";
+			this.txtAvg.Location = new System.Drawing.Point(135, 77);
+			this.txtAvg.Name = "txtAvg";
+			this.txtAvg.Size = new System.Drawing.Size(100, 25);
+			this.txtAvg.TabIndex = 3;
+			// 
+			// txtSum
+			// 
+			this.txtSum.Location = new System.Drawing.Point(135, 31);
+			this.txtSum.Name = "txtSum";
+			this.txtSum.Size = new System.Drawing.Size(100, 25);
+			this.txtSum.TabIndex = 2;
 			// 
 			// lblAvg
 			// 
@@ -139,19 +144,14 @@
 			this.lblAvg.TabIndex = 1;
 			this.lblAvg.Text = "평균";
 			// 
-			// txtTotal
+			// lblSum
 			// 
-			this.txtTotal.Location = new System.Drawing.Point(135, 31);
-			this.txtTotal.Name = "txtTotal";
-			this.txtTotal.Size = new System.Drawing.Size(100, 25);
-			this.txtTotal.TabIndex = 2;
-			// 
-			// txtAvg
-			// 
-			this.txtAvg.Location = new System.Drawing.Point(135, 77);
-			this.txtAvg.Name = "txtAvg";
-			this.txtAvg.Size = new System.Drawing.Size(100, 25);
-			this.txtAvg.TabIndex = 3;
+			this.lblSum.AutoSize = true;
+			this.lblSum.Location = new System.Drawing.Point(21, 39);
+			this.lblSum.Name = "lblSum";
+			this.lblSum.Size = new System.Drawing.Size(36, 18);
+			this.lblSum.TabIndex = 0;
+			this.lblSum.Text = "총점";
 			// 
 			// btnCalc
 			// 
@@ -161,6 +161,7 @@
 			this.btnCalc.TabIndex = 2;
 			this.btnCalc.Text = "계산";
 			this.btnCalc.UseVisualStyleBackColor = true;
+			this.btnCalc.Click += new System.EventHandler(this.btnCalc_Click);
 			// 
 			// Form1
 			// 
@@ -192,9 +193,9 @@
 		private System.Windows.Forms.Label lblMath;
 		private System.Windows.Forms.Label lblKor;
 		private System.Windows.Forms.TextBox txtAvg;
-		private System.Windows.Forms.TextBox txtTotal;
+		private System.Windows.Forms.TextBox txtSum;
 		private System.Windows.Forms.Label lblAvg;
-		private System.Windows.Forms.Label lblTotal;
+		private System.Windows.Forms.Label lblSum;
 		private System.Windows.Forms.Button btnCalc;
 	}
 }
